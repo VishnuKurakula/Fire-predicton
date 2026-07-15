@@ -1,0 +1,22 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+
+# Backend uploads (keep the folder, ignore contents)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+python_scripts/model.pkl
+python_scripts/scaler.pkl
+python_scripts/model_meta.json
+python_scripts/dataset.xlsx
+python_scripts/dataset.csv
+python_scripts/*.xlsx
+python_scripts/*.csv
+.venv/
+venv/

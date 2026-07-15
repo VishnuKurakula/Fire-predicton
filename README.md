@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ember — Forest Fire Risk Prediction (Full Stack)
 
 A production-style full-stack app that wraps the Random Forest fire-risk
@@ -137,3 +138,7 @@ Visit `http://localhost:5173`.
   to **stdout**, which is the contract the Node backend parses.
 - Passwords are hashed with bcrypt; routes are protected with JWT;
   admin-only routes are additionally gated by an `adminOnly` middleware.
+=======
+# Fire-predicton
+Forest Fire Prediction System using MERN and Machine Learning
+>>>>>>> b52173dc381116291ac0bf1b463e7493831d5223
